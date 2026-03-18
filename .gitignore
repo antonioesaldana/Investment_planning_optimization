@@ -1,0 +1,37 @@
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── IDE / Editor ────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ── Solver artifacts ────────────────────────────────────────────────────────
+*.lp
+*.ilp
+*.log
+solver.log
+gurobi_*.log
+
+# ── Generated outputs ──────────────────────────────────────────────────────
+output/
+temp-plot.html
+network_socp_results.html
+network_plot.html
+*.png
+
+# ── Data artifacts (large / generated) ──────────────────────────────────────
+*.h5
+~$*
+
+# ── OS files ────────────────────────────────────────────────────────────────
+Thumbs.db
+.DS_Store

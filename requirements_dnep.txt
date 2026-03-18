@@ -1,0 +1,9 @@
+pyomo>=6.0
+pandas>=1.5
+plotly>=5.0
+networkx>=3.0
+openpyxl>=3.0
+matplotlib>=3.5
+numpy>=1.21
+# Optional: uncomment if Gurobi is available
+# gurobipy>=10.0

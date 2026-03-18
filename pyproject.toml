@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "dnep"
+version = "1.0.0"
+description = "SOCP-based Distribution Network Expansion Planning with battery storage, line/transformer upgrades, and interactive visualisation."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Antonio", email = "antonio@upc.edu"},
+]
+keywords = ["distribution-network", "expansion-planning", "SOCP", "pyomo", "MILP", "battery-storage"]
+
+dependencies = [
+    "pyomo>=6.0",
+    "pandas>=1.5",
+    "plotly>=5.0",
+    "networkx>=3.0",
+    "openpyxl>=3.0",
+    "matplotlib>=3.5",
+    "numpy>=1.21",
+]
+
+[project.optional-dependencies]
+gurobi = ["gurobipy>=10.0"]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+dnep-optimize = "scripts.run_optimizer:main"
+dnep-visualize = "scripts.run_visualization:main"
+
+[tool.setuptools.packages.find]
+include = ["dnep*", "scripts*"]
